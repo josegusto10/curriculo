@@ -1,0 +1,103 @@
+{
+  "educacao": [
+    {
+      "descricao": "Formação sólida em algoritmos, estruturas de dados, engenharia de software e sistemas distribuídos. TCC em otimização de consultas em bancos de dados relacionais.",
+      "instituicao": "Universidade Federal de Minas Gerais (UFMG)",
+      "periodo": "2018 — 2022",
+      "titulo": "Bacharelado em Ciência da Computação"
+    }
+  ],
+  "email": "joseaugustofariabarcelos@gmail.com",
+  "endereco": "Belo Horizonte, MG",
+  "experiencias": [
+    {
+      "cargo": "Founder",
+      "descricao": "Fundação e liderança da Crevva Group, conduzindo a estratégia do negócio, desenvolvimento de produto e crescimento da empresa desde sua criação.",
+      "empresa": "Crevva Group — crevvagroup.com",
+      "periodo": "Nov 2025 — Presente"
+    },
+    {
+      "cargo": "Desenvolvedor Backend Pleno",
+      "descricao": "Desenvolvimento e manutenção de APIs RESTful com Python/Flask e FastAPI. Integração com PostgreSQL e Redis. Implementação de pipelines CI/CD com GitHub Actions e containerização Docker.",
+      "empresa": "Jl CONTADORES LTDA",
+      "periodo": "Jan 2023 — Presente"
+    },
+    {
+      "cargo": "Desenvolvedor Python Junior",
+      "descricao": "Desenvolvimento de scripts de automação e APIs para processamento de dados em larga escala. Trabalho com Django, Celery e integração de serviços de terceiros via APIs REST.",
+      "empresa": "GRUPO BARCELOS",
+      "periodo": "Mar 2022 — Dez 2022"
+    }
+  ],
+  "github": "github.com/joseaugusto",
+  "habilidades": [
+    {
+      "nivel": 92,
+      "nome": "Python"
+    },
+    {
+      "nivel": 88,
+      "nome": "Flask / FastAPI"
+    },
+    {
+      "nivel": 82,
+      "nome": "PostgreSQL / Redis"
+    },
+    {
+      "nivel": 75,
+      "nome": "Docker / Kubernetes"
+    },
+    {
+      "nivel": 87,
+      "nome": "Git / CI-CD"
+    },
+    {
+      "nivel": 90,
+      "nome": "Arquitetura REST"
+    }
+  ],
+  "linkedin": "linkedin.com/in/joseaugusto",
+  "nome": "José Augusto Faria Barcelos",
+  "projetos": [
+    {
+      "descricao": "API RESTful completa para controle de finanças pessoais com autenticação JWT, relatórios analíticos e integração com Open Banking.",
+      "link": "#",
+      "nome": "API de Gestão Financeira",
+      "tecnologias": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "JWT"
+      ]
+    },
+    {
+      "descricao": "Dashboard em tempo real para monitoramento de servidores e microsserviços com alertas automáticos via Slack e PagerDuty.",
+      "link": "#",
+      "nome": "Sistema de Monitoramento",
+      "tecnologias": [
+        "Python",
+        "Flask",
+        "Redis",
+        "WebSockets",
+        "Grafana"
+      ]
+    },
+    {
+      "descricao": "Ferramenta de extração e análise de dados de portais governamentais com geração automatizada de relatórios e dashboards interativos.",
+      "link": "#",
+      "nome": "Crawler de Dados Públicos",
+      "tecnologias": [
+        "Python",
+        "Scrapy",
+        "Pandas",
+        "PostgreSQL",
+        "Plotly"
+      ]
+    }
+  ],
+  "sobre": "Desenvolvedor apaixonado por tecnologia com mais de 5 anos de experiência criando soluções escaláveis e eficientes. Especializado em Python, APIs RESTful e arquiteturas de microsserviços. Acredito que código limpo e bem arquitetado é a base de produtos extraordinários.",
+  "subtitulo": "Transformando ideias em soluções digitais de alto impacto",
+  "telefone": "(31) 9 7149-7008",
+  "titulo": "Desenvolvedor Backend Python"
+}

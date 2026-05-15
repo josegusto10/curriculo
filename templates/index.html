@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Currículo profissional interativo">
+  <title>Currículo Profissional</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-initials" id="nav-initials">JS</span>
+        <span class="logo-name"     id="nav-name">Carregando…</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#educacao">Educação</a></li>
+        <li><a href="#contato" class="nav-cta">Contato</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ─────────────────────────────────────────────────────── -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#educacao">Educação</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ── Hero ──────────────────────────────────────────────────────────── -->
+    <section class="hero" id="inicio">
+      <div class="hero-glow"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-container">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          <span>Disponível para novas oportunidades</span>
+        </div>
+        <h1 class="hero-name reveal" data-path="nome">Carregando…</h1>
+        <p  class="hero-title reveal" data-path="titulo"></p>
+        <p  class="hero-subtitle reveal" data-path="subtitulo"></p>
+        <div class="hero-actions reveal">
+          <a href="#contato" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Entrar em Contato
+          </a>
+          <a href="#projetos" class="btn btn-outline">
+            <i class="fas fa-code"></i> Ver Projetos
+          </a>
+        </div>
+        <div class="hero-scroll reveal">
+          <span>Role para explorar</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── About ─────────────────────────────────────────────────────────── -->
+    <section class="section" id="sobre">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Quem sou</span>
+          <h2 class="section-title">Sobre Mim</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-avatar reveal">
+            <div class="avatar-wrapper">
+              <div class="avatar-placeholder"><i class="fas fa-user"></i></div>
+              <div class="avatar-ring"></div>
+            </div>
+            <div class="about-stats">
+              <div class="stat">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">Anos de Experiência</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">20+</span>
+                <span class="stat-label">Projetos Entregues</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <p class="about-text" data-path="sobre"></p>
+            <div class="about-info">
+              <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span data-path="email"></span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-phone"></i>
+                <span data-path="telefone"></span>
+              </div>
+              <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-path="endereco"></span>
+              </div>
+              <div class="info-item">
+                <i class="fab fa-linkedin"></i>
+                <span data-path="linkedin"></span>
+              </div>
+              <div class="info-item">
+                <i class="fab fa-github"></i>
+                <span data-path="github"></span>
+              </div>
+            </div>
+            <a href="#projetos" class="btn btn-primary">
+              <i class="fas fa-folder-open"></i> Ver Projetos
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Experience ─────────────────────────────────────────────────────── -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Trajetória</span>
+          <h2 class="section-title">Experiência Profissional</h2>
+        </div>
+        <div class="timeline" id="timeline-experiencia">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Skills ─────────────────────────────────────────────────────────── -->
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Competências</span>
+          <h2 class="section-title">Habilidades Técnicas</h2>
+        </div>
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Projects ───────────────────────────────────────────────────────── -->
+    <section class="section section-alt" id="projetos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfólio</span>
+          <h2 class="section-title">Projetos em Destaque</h2>
+        </div>
+        <div class="projects-grid" id="projects-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Education ──────────────────────────────────────────────────────── -->
+    <section class="section" id="educacao">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Formação</span>
+          <h2 class="section-title">Educação</h2>
+        </div>
+        <div class="timeline" id="timeline-educacao">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact ────────────────────────────────────────────────────────── -->
+    <section class="section section-dark" id="contato">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag section-tag-light">Vamos Conversar</span>
+          <h2 class="section-title section-title-light">Entre em Contato</h2>
+          <p class="section-subtitle-light">Aberto a novas oportunidades e colaborações. Envie uma mensagem!</p>
+        </div>
+        <div class="contact-grid">
+
+          <!-- Info -->
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <p id="contact-email"></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4>Telefone</h4>
+                <p id="contact-phone"></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Localização</h4>
+                <p id="contact-location"></p>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="contact-form-wrapper reveal">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-nome">Nome completo</label>
+                  <input type="text" id="form-nome" placeholder="Seu nome" autocomplete="name">
+                  <span class="field-error" id="err-nome">Nome obrigatório.</span>
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email</label>
+                  <input type="email" id="form-email" placeholder="seu@email.com" autocomplete="email">
+                  <span class="field-error" id="err-email">Email válido obrigatório.</span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-assunto">Assunto</label>
+                <input type="text" id="form-assunto" placeholder="Sobre o que deseja falar?">
+              </div>
+              <div class="form-group">
+                <label for="form-mensagem">Mensagem</label>
+                <textarea id="form-mensagem" rows="5" placeholder="Escreva sua mensagem aqui…"></textarea>
+                <span class="field-error" id="err-mensagem">Mensagem obrigatória.</span>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+                <i class="fas fa-paper-plane"></i>
+                <span>Enviar Mensagem</span>
+              </button>
+            </form>
+            <div class="form-success" id="form-success">
+              <i class="fas fa-check-circle"></i>
+              <h3>Mensagem enviada!</h3>
+              <p>Obrigado pelo contato. Responderei em breve.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 <span id="footer-name">—</span>. Todos os direitos reservados.</p>
+      <p class="footer-sub">Feito com <i class="fas fa-heart"></i> usando Python &amp; Flask</p>
+    </div>
+  </footer>
+
+  <!-- ── Edit Mode Controls ─────────────────────────────────────────────────── -->
+  <div class="edit-fab" id="edit-fab" title="Alternar Modo de Edição" role="button" tabindex="0">
+    <i class="fas fa-pen" id="edit-icon"></i>
+  </div>
+  <div class="edit-panel" id="edit-panel" role="dialog" aria-label="Painel de edição">
+    <div class="edit-panel-header">
+      <i class="fas fa-pen-to-square"></i>
+      <span>Modo de Edição</span>
+    </div>
+    <p class="edit-panel-info">Clique em qualquer campo de texto para editar diretamente na página.</p>
+    <button class="btn btn-save" id="btn-save">
+      <i class="fas fa-save"></i> Salvar Alterações
+    </button>
+    <button class="btn btn-cancel" id="btn-cancel">
+      <i class="fas fa-times"></i> Cancelar
+    </button>
+  </div>
+
+  <!-- ── Toast Notification ────────────────────────────────────────────────── -->
+  <div class="toast" id="toast" role="alert" aria-live="polite">
+    <i class="toast-icon fas fa-check-circle" id="toast-icon"></i>
+    <span id="toast-message">Operação realizada.</span>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
